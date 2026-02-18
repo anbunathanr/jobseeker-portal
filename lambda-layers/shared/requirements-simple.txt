@@ -1,0 +1,5 @@
+# Ultra-simplified requirements - only pure Python packages
+boto3==1.34.0
+requests==2.31.0
+# Note: psycopg2-binary, pandas, numpy, and opensearch-py removed due to compilation issues
+# These will be handled by AWS Lambda runtime or separate layers

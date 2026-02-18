@@ -1,0 +1,4 @@
+# file: D:\Projects\Job_Assist_Hackathon\lambda-functions\job-scraper\lambda_function.py
+# hypothesis_version: 6.151.4
+
+[100, 200, 400, 500, 1000, '*', 'Content-Type', 'USA', 'United States', 'application/json', 'body', 'company', 'company_normalized', 'details', 'error', 'events', 'first', 'glassdoor', 'headers', 'indeed', 'jobs_count', 'linkedin', 'location', 'location_normalized', 'location_searched', 'locations', 'max_results', 'message', 'nan', 'rds-data', 's3', 'scraped_timestamp', 'search_term_used', 'search_terms', 'sites', 'sites_used', 'software engineer', 'statusCode', 'timestamp', 'title', 'title_normalized', 'zip_recruiter']

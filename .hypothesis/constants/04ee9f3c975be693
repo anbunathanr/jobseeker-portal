@@ -1,0 +1,4 @@
+# file: D:\Projects\Job_Assist_Hackathon\lambda-layers\shared\python\__init__.py
+# hypothesis_version: 6.151.4
+
+['AWSDataInterface', 'SearchResult', 'StorageResult']

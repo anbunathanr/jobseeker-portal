@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# CDK
+*.js
+*.js.map
+*.d.ts
+cdk.out/
+cdk.context.json
+
+# Environment variables
+.env
+frontend/.env
+
+# Build outputs
+frontend/build/
+dist/
+coverage/
+
+# Lambda layers
+lambda-layers/shared/python/
+lambda-layers/shared/shared-layer.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# AWS
+.aws/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
